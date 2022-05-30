@@ -1,4 +1,4 @@
-Welcome to the ScreenSaverQT wiki!
+Welcome to the ScreenSaverQT wiki!  
 Continuation of my old Java version of this App to C++ QT.
 
 <p align="center">
