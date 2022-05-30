@@ -14,6 +14,11 @@ Configuration:
 - You can now choose to hide any button you want (NOTE: hidding all the buttons will open an invisible windows)
 - Most of the JAVA configuration have been keep
 
+The app is frameless,
+- to move the APP, you can grab any none activable object (the Titles) to move the app where you want
+- to resize the APP, push CRTL to show a frame to resize the app
+- to close the APP, push CTRL and ESC to quit
+
 RAM:
 - 15 Mo with all the button display
 - 40 Mo with a script started (will go back to the previous value after)
