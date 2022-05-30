@@ -1,8 +1,9 @@
 Welcome to the ScreenSaverQT wiki!
 Continuation of my old Java version of this App to C++ QT.
 
+<center>
 ![Capture](https://user-images.githubusercontent.com/65301407/171037104-403d9c27-7441-4845-b972-db83597892df.png)
-
+</center>
 
 Functionalities:
 - Standby computer. (Standby / Hibernate)
